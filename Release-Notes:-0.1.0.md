@@ -36,4 +36,4 @@ and update it. Github conveniently keeps things working after a rename. You can
 update the remote url if you feel like it, though.
 
 If you are a Gecko developer, you can take a look at [a possible
-workflow](http://glandium.org/blog/?page_id=3438).
+workflow](A-git-workflow-for-Gecko-development).
