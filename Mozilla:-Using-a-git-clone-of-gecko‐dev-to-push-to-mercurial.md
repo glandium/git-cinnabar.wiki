@@ -1,5 +1,5 @@
-The [`next` branch of
-git-cinnabar](https://github.com/glandium/git-cinnabar/tree/next) now has
+The [`master` branch of
+git-cinnabar](https://github.com/glandium/git-cinnabar/tree/master) now has
 minimal support for grafting, enough to allow to graft a clone of
 [`gecko-dev`](https://github.com/mozilla/gecko-dev) to
 [`mozilla-central`](https://hg.mozilla.org/mozilla-central) and other Mozilla
@@ -27,7 +27,7 @@ new commits. Eventually, I hope we can switch `gecko-dev` itself to use
 git-cinnabar instead of hg-git, which would solve this issue.
 
 Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
-clone, and git-cinnabar `next` installed:
+clone, and git-cinnabar `master` installed:
 
 - Change the remote URL:
 ```
@@ -74,7 +74,7 @@ cases, what you push to Mercurial won't have the same commit SHA-1 in
 cases, this shouldn't happen).
 
 Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
-clone, and git-cinnabar `next` installed:
+clone, and git-cinnabar `master` installed:
 
 - Add a remote for all mercurial repositories you want to track:
 ```

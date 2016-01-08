@@ -1,4 +1,4 @@
-Using git-cinnabar on Windows has been tested on the `next` branch and
+Using git-cinnabar on Windows has been tested on the `master` branch and
 adjustments were done so that it works properly in all the tested environments.
 
 However, the "native" helper was not compiled in any of those environments.
