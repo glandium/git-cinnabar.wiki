@@ -34,8 +34,8 @@ After that, using git-cinnabar should work.
 
 ## MozillaBuild and Git for Windows
 
-(Git for Windows 32-bits is untested, but assumed to have the same issue as
-MSys2 32-bits, so follow the extra instructions above)
+Note: Git for Windows 32-bits already performs `/usr/bin/rebaseall` as part of its
+installation, therefore the MSys2 32-bits issue mentioned above does not apply.
 
 Assuming [MozillaBuild](https://wiki.mozilla.org/MozillaBuild) is installed in
 `c:\mozilla-build` and [Git for Windows](https://git-for-windows.github.io/) in
