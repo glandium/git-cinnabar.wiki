@@ -24,7 +24,6 @@ release.
 - Make the connection to a mercurial repository through ssh respect the
   `GIT_SSH` and `GIT_SSH_COMMAND` environment variables.
 - `git cinnabar` now has a proper argument parser for all its subcommands.
-- `git cinnabar reclone` now doesn't update remotes with skipDefaultUpdate.
 - A new `git cinnabar python` command allows to run python scripts or open a
   python shell with the right sys.path to import the cinnabar module.
 - All git-cinnabar metadata is now kept under a single ref (although for
@@ -34,6 +33,7 @@ release.
 - git-cinnabar metadata now tracks the manifests DAG.
 - A new `git cinnabar bundle` command allows to create mercurial bundles,
   mostly for debugging purposes, without requiring to hit a mercurial server.
+- Updated git to 2.7.0 for the native helper.
 
 # Development process changes
 
