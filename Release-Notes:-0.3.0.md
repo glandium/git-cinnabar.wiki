@@ -14,7 +14,7 @@ release.
   matching mercurial changesets. This allows to migrate from some other
   hg-to-git tool to git-cinnabar while preserving the existing git commits.
   See [an example of how this works with the git clone of the Gecko mercurial
-  repository](Mozilla:-Using-a-git-clone-of-gecko‐dev-to-push-to-mercurial)
+  repository](Mozilla%3A-Using-a-git-clone-of-gecko‐dev-to-push-to-mercurial)
 - Avoid mercurial printing its progress bar, messing up with git-cinnabar's
   output.
 - It is now possible to fetch from an incremental mercurial bundle (without

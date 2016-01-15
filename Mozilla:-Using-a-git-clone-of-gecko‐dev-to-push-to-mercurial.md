@@ -51,7 +51,7 @@ $ git remote set-url --push aurora hg::ssh://hg.mozilla.org/releases/mozilla-aur
 ```
 
 Now, you're mostly done setting things up. Check out the [git workflow for
-Gecko development](Mozilla:-A-git-workflow-for-Gecko-development) for how to
+Gecko development](Mozilla%3A-A-git-workflow-for-Gecko-development) for how to
 work from there.
 
 ## Following gecko-dev
