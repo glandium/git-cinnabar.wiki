@@ -29,9 +29,9 @@ release.
   python shell with the right sys.path to import the cinnabar module.
 - All git-cinnabar metadata is now kept under a single ref (although for
   convenience, other refs are created, but they can be derived if necessary).
-- git-cinnabar metadata now tracks the manifest DAG.
 - Consequently, a new `git cinnabar rollback` command allows to roll back to
   previous metadata states.
+- git-cinnabar metadata now tracks the manifests DAG.
 - A new `git cinnabar bundle` command allows to create mercurial bundles,
   mostly for debugging purposes, without requiring to hit a mercurial server.
 
