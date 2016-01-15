@@ -1,10 +1,4 @@
-The [`master` branch of
-git-cinnabar](https://github.com/glandium/git-cinnabar/tree/master) now has
-minimal support for grafting, enough to allow to graft a clone of
-[`gecko-dev`](https://github.com/mozilla/gecko-dev) to
-[`mozilla-central`](https://hg.mozilla.org/mozilla-central) and other Mozilla
-branches. This will be available in version 0.3, but if you are interested, you
-can already try it.
+The following setups require version 0.3.0 or higher of git-cinnabar.
 
 There are two ways you can work with `gecko-dev` and git-cinnabar.
 
@@ -27,7 +21,7 @@ new commits. Eventually, I hope we can switch `gecko-dev` itself to use
 git-cinnabar instead of hg-git, which would solve this issue.
 
 Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
-clone, and git-cinnabar `master` installed:
+clone, and git-cinnabar 0.3.0 or higher installed:
 
 - Change the remote URL:
 ```
@@ -44,7 +38,7 @@ $ git remote add aurora hg::https://hg.mozilla.org/releases/mozilla-aurora
 
 - Pull with grafting enabled:
 ```
-$ git -c cinnabar.graft=true -c cinnabar.graft-refs=refs/remotes/origin/* remote update
+$ git -c cinnabar.graft=true remote update
 ```
 (replace `origin` with the remote name for `gecko-dev` if it's not `origin`)
 
@@ -62,19 +56,19 @@ work from there.
 
 ## Following gecko-dev
 
-This setup allows to keep pulling from `gecko-dev` and thus keep the same SHA-1s.
-It relies on everything pulled from Mercurial existing in `gecko-dev`, which
-makes it cumbersome, which is why I don't recommend using it. For instance, you
-may end up pulling from Mercurial before the server-side mirroring made things
-available in `gecko-dev`, and that will fail. Some commands such as git pull
---rebase will require you to ensure `gecko-dev` is up-to-date first (that makes
-winning push races essentially impossible). And more importantly, in some
-cases, what you push to Mercurial won't have the same commit SHA-1 in
-`gecko-dev`, so you'll have to manually deal with that (fortunately, it most
-cases, this shouldn't happen).
+This setup allows to keep pulling from `gecko-dev` and thus keep the same
+SHA-1s.  It relies on everything pulled from Mercurial existing in `gecko-dev`,
+which makes it cumbersome in some ways, which is why I don't recommend using
+it. For instance, you may end up pulling from Mercurial before the server-side
+mirroring made things available in `gecko-dev`, and that will fail. Some
+commands such as git pull --rebase will require you to ensure `gecko-dev` is
+up-to-date first (that makes winning push races essentially impossible). And
+more importantly, in some cases, what you push to Mercurial won't have the same
+commit SHA-1 in `gecko-dev`, so you'll have to manually deal with that
+(fortunately, it most cases, this shouldn't happen).
 
 Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
-clone, and git-cinnabar `master` installed:
+clone, and git-cinnabar 0.3.0 or higher installed:
 
 - Add a remote for all mercurial repositories you want to track:
 ```
@@ -92,41 +86,18 @@ $ git remote set-url --push aurora hg::ssh://hg.mozilla.org/releases/mozilla-aur
 (...)
 ```
 
-- For each of those remotes, set a refspec that limits to pulling the tip of
-  the default branch:
-```
-$ git config remote.central.fetch +refs/heads/branches/default/tip:refs/remotes/central/default
-$ git config remote.inbound.fetch +refs/heads/branches/default/tip:refs/remotes/inbound/default
-$ git config remote.aurora.fetch +refs/heads/branches/default/tip:refs/remotes/aurora/default
-(...)
-```
 Other branches can be added, but that must be done with care, because not all
 branches are exposed on `gecko-dev`.
 
 - Set git-cinnabar grafting mode permanently:
 ```
-$ git config cinnabar.graft only
+$ git config cinnabar.graft true
 ```
-
-- Make git-cinnabar never store metadata when pushing:
-```
-$ git config cinnabar.data never
-```
-
-- Make git-cinnabar only graft with `gecko-dev` commits:
-```
-$ git config cinnabar.graft-refs refs/remotes/origin/*
-```
-(replace `origin` with the remote name for `gecko-dev` if it's not `origin`)
 
 - Then pull from all remotes:
 ```
 $ git remote update
 ```
-
-Retry as long as you see errors about "Not allowing non-graft import". This
-will keep happening until all Mercurial changesets you're trying to pull make
-it to `gecko-dev`.
 
 With this setup, you can now happily push to Mercurial and see your commits
 appear in `gecko-dev` after a while. As long as you don't copy or move files,
