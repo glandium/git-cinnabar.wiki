@@ -36,7 +36,7 @@ $ git remote add aurora hg::https://hg.mozilla.org/releases/mozilla-aurora
 (...)
 ```
 
-- Pull with grafting enabled:
+- Pull with grafting enabled (**this may take hours**):
 ```
 $ git -c cinnabar.graft=true remote update
 ```
