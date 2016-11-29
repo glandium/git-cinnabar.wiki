@@ -7,4 +7,4 @@
 - Fixed some corner cases involving empty files. This prevented cloning Mozilla's stylo incubator repository.
 - Fixed some correctness issues in file parenting when pushing changesets pulled from one mercurial repository to another.
 - Various improvements to the rules to build the helper.
-- Experimental (and slow) support for pushing merges, with caveats. See issue #20 for details about the current status.
+- Experimental (and slow) support for pushing merges, with caveats. See [issue #20](https://github.com/glandium/git-cinnabar/issues/20) for details about the current status.
