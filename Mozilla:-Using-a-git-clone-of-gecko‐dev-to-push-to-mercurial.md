@@ -2,6 +2,19 @@ The following setups require version 0.3.0 or higher of git-cinnabar.
 
 There are two ways you can work with `gecko-dev` and git-cinnabar.
 
+But first...
+
+## A head start
+
+Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
+clone, and git-cinnabar 0.4.0rc or higher installed, you can get a head start
+on both setups described below by running the following command from that
+gecko-dev clone:
+
+```
+$ curl -sL https://gist.github.com/glandium/56a61454b2c3a1ad2cc269cc91292a56/raw/bfb66d417cd1ab07d96ebe64cdb83a4217703db9/import.py | git cinnabar python
+```
+
 ## Switching to git-cinnabar
 
 This is the recommended setup.
@@ -36,11 +49,10 @@ $ git remote add aurora hg::https://hg.mozilla.org/releases/mozilla-aurora
 (...)
 ```
 
-- Pull with grafting enabled (**this may take hours**):
+- Pull with grafting enabled:
 ```
 $ git -c cinnabar.graft=true remote update
 ```
-(replace `origin` with the remote name for `gecko-dev` if it's not `origin`)
 
 - Finish the setup by setting push urls for all those remotes:
 ```
