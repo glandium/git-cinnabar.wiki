@@ -22,30 +22,20 @@ $ git config fetch.prune true
 ```
 $ git config push.default upstream
 ```
-- Add remotes for the mercurial repositories you pull from:
+- Add a remote for the unified Mozilla repository:
 ```
-$ git remote add central hg::https://hg.mozilla.org/mozilla-central -t branches/default/tip
-$ git remote add inbound hg::https://hg.mozilla.org/integration/mozilla-inbound -t branches/default/tip
-$ git remote set-url --push inbound hg::ssh://hg.mozilla.org/integration/mozilla-inbound
+$ git remote add mozilla hg::https://hg.mozilla.org/mozilla-unified -t bookmarks/central
+$ git remote set-url --push mozilla hg::ssh://hg.mozilla.org/integration/mozilla-inbound
 (...)
 ```
--t branches/default/tip is there to reduce the amount of churn from the old
-branches on these repositories. If you want access to all the branch tips, my
-recommended setting is the following:
+`-t bookmarks/central` is there to reduce the amount of churn from all the branches
+on this repository. You can add other branches such as with additional `-t` flags.
+Or you can add a refspec for all the bookmarks from that repository:
 ```
-$ git config remote.central.fetch +refs/heads/branches/*/tip:refs/remotes/central/*
-$ git config remote.inbound.fetch +refs/heads/branches/*/tip:refs/remotes/inbound/*
+$ git config remote.mozilla.fetch +refs/heads/bookmarks/*:refs/remotes/mozilla/*
 ```
-This exposes the branch tips as `refs/remotes/$remote/$branch` instead of
-`refs/remotes/$remote/branches/$branch/tip`. You can use a similar setup
-without the wildcards if you want the remote branch names to be shorter, such
-as:
-```
-$ git config remote.central.fetch +refs/heads/branches/default/tip:refs/remotes/central/default
-$ git config remote.inbound.fetch +refs/heads/branches/default/tip:refs/remotes/inbound/default
-```
-This exposes the tip of the default branch as `refs/remotes/$remote/default`
-instead of `refs/remotes/$remote/branches/default/tip`.
+This exposes the bookmarks as `refs/remotes/mozilla/$bookmark` instead of
+`refs/remotes/mozilla/bookmarks/$bookmark`.
 - Setup a remote for the try server:
 ```
 $ git remote add try hg::https://hg.mozilla.org/try
@@ -61,13 +51,13 @@ This essentially does `git fetch` on all remotes, except try.
 
 With this setup, you can e.g. create new topic branches based on the remote branches:
 ```
-$ git checkout -b bugxxxxxxx inbound/branches/default/tip
+$ git checkout -b bugxxxxxxx mozilla/bookmarks/central
 ```
 or
 ```
-$ git checkout -b bugxxxxxxx inbound/default
+$ git checkout -b bugxxxxxxx mozilla/central
 ```
-depending on your `remote.inbound.fetch` settings (see above).
+depending on your `remote.mozilla.fetch` settings (see above).
 
 When you're ready to test your code on try, create a commit with the [try
 syntax](https://wiki.mozilla.org/ReleaseEngineering/TryServer#How_to_push_to_try),
