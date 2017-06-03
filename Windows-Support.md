@@ -46,7 +46,9 @@ When using the Git bash shell, set your `PATH` environment variable as follows:
 $ PATH="$PATH:/c/mozilla-build/python:/path/to/git-cinnabar"
 ```
 
-> Note that cloning mozilla-central requires a lot of memory, which could exceed the limit of the 32 bit python comes with MozillaBuild. If you encounter MemoeryError, try to install 64 bit python instead. See [#110](https://github.com/glandium/git-cinnabar/issues/110) for more information.
+> Note that cloning mozilla-central requires a lot of memory. If you encounter
+> MemoryError, try to upgrade git-cinnabar to version 0.5.0b1. If that is not
+> enough, try to use a 64-bit python instead.
 
 This will use python from MozillaBuild, since the MSys2 environment that comes
 with Git for Windows doesn't contain one. You can then use git-cinnabar normally.
