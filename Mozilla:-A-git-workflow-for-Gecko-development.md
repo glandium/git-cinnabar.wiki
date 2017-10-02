@@ -91,3 +91,10 @@ will be a `git-gc`-like command.
 Please report any issue you encounter in the comments, or, if they are
 git-cinnabar related, [on
 github](https://github.com/glandium/git-cinnabar/issues/new).
+
+## Other Tips
+
+Checking out a changset from try:
+```
+$ git cinnabar fetch try <changeset>
+```
