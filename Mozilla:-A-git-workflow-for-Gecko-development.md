@@ -6,8 +6,11 @@ mercurial libraries is pretty limited.
 - Use git 2.2.2 or newer, or rebuild an older git with this patch applied:
   https://github.com/git/git/commit/61e704e38a4c3e181403a766c5cf28814e4102e4.
 It will make small fetches and pushes much faster.
-- Install [git-cinnabar](https://github.com/glandium/git-cinnabar). Just clone
-  it somewhere, and put that directory in your `PATH`.
+- Install [git-cinnabar](https://github.com/glandium/git-cinnabar) (see the
+  Setup section in the
+  [README](https://github.com/glandium/git-cinnabar/blob/release/README.md#setup)—essentially
+  just clone it somewhere, put the path to your local clone in your `PATH`,
+  then install the native helper for faster operations).
 - Create a git repository for Mozilla code:
 ```
 $ git init gecko
