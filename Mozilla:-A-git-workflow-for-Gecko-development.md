@@ -1,5 +1,6 @@
 Here is my recommended setup for Gecko development with git:
 
+- If you're on macOS you should just use the homebrew version of git-cinnabar. It will work out of the box. Otherwise you might run into python sadness. (Unsupported bundle version...)
 - Install mercurial (only needed for its libraries). You probably already have
   it installed. Eventually, this dependency will go away, because the use of
 mercurial libraries is pretty limited.
