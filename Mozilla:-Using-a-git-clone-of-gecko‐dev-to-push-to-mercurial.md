@@ -2,19 +2,6 @@ The following setups require version 0.3.0 or higher of git-cinnabar.
 
 There are two ways you can work with `gecko-dev` and git-cinnabar.
 
-But first...
-
-## A head start
-
-Assuming you already have a [`gecko-dev`](https://github.com/mozilla/gecko-dev)
-clone, and git-cinnabar 0.4.0rc or higher installed, you can get a head start
-on both setups described below by running the following command from that
-gecko-dev clone:
-
-```
-$ curl -sL https://gist.github.com/glandium/56a61454b2c3a1ad2cc269cc91292a56/raw/bfb66d417cd1ab07d96ebe64cdb83a4217703db9/import.py | git cinnabar python
-```
-
 ## Switching to git-cinnabar
 
 This is the recommended setup.
@@ -54,6 +41,12 @@ $ git remote add aurora hg::https://hg.mozilla.org/releases/mozilla-aurora
 $ git -c cinnabar.graft=true remote update
 ```
 
+If you are using git-cinnabar 0.5.0b4 or newer, or master, you can use the 
+following instead, for something faster:
+```
+$ git -c cinnabar.clone=https://github.com/glandium/gecko-dev -c cinnabar.graft=true remote update
+```
+
 - Finish the setup by setting push urls for all those remotes:
 ```
 $ git remote set-url --push origin hg::ssh://hg.mozilla.org/mozilla-central
@@ -74,7 +67,7 @@ which makes it cumbersome in some ways, which is why I don't recommend using
 it. For instance, you may end up pulling from Mercurial before the server-side
 mirroring made things available in `gecko-dev`, and that will fail. Some
 commands such as git pull --rebase will require you to ensure `gecko-dev` is
-up-to-date first (that makes winning push races essentially impossible). And
+up-to-date first (that makes winning push races essentially impossible). And 
 more importantly, in some cases, what you push to Mercurial won't have the same
 commit SHA-1 in `gecko-dev`, so you'll have to manually deal with that
 (fortunately, it most cases, this shouldn't happen).
@@ -109,6 +102,12 @@ $ git config cinnabar.graft true
 - Then pull from all remotes:
 ```
 $ git remote update
+```
+
+If you are using git-cinnabar 0.5.0b4 or newer, or master, you can use the
+following instead, for something faster:
+```
+$ git -c cinnabar.clone=https://github.com/glandium/gecko-dev remote update
 ```
 
 With this setup, you can now happily push to Mercurial and see your commits
