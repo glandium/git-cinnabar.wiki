@@ -2,7 +2,7 @@
 
 - Fixed incompatibility with Mercurial 3.4.
 - Performance and memory consumption improvements.
-- Work around networking issues while download clone bundles from Mozilla CDN with range requests to continue past failure.
+- Work around networking issues while downloading clone bundles from Mozilla CDN with range requests to continue past failure.
 - Miscellaneous metadata format changes.
 - The prebuilt helper for Linux now works across more distributions (as long as libcurl.so.4 is present, it should work)
 - Updated git to 2.18.0 for the helper.
