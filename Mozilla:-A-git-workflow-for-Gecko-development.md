@@ -13,7 +13,7 @@ mercurial libraries is pretty limited.
 ```
 $ git clone hg::https://hg.mozilla.org/mozilla-unified gecko && cd gecko
 ```
-If you are using git-cinnabar version 0.5.0b4 or newer, or master, you can also try the following for a faster clone (albeit, larger on disk and network transfer):
+If you are using git-cinnabar version 0.5.0b4 or newer, you can also try the following for a faster clone (albeit, larger on disk and network transfer):
 ```
 $ git -c cinnabar.clone=https://github.com/glandium/gecko clone hg::https://hg.mozilla.org/mozilla-unified gecko && cd gecko
 ```
