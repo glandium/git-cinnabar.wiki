@@ -1,1 +1,25 @@
-Welcome to the git-cinnabar wiki!
+Welcome to the git-cinnabar wiki.
+
+## Contributing ##
+
+* This wiki is open to editing by anyone with a GitHub account.
+* Please be considerate of external links if you're going to rename or removing a wiki page.
+
+
+Table of Contents
+=================
+
+
++ [Release notes](#release-notes)
++ [For Mozilla developers](#for-mozilla-developers)
+
+
+## Release notes
+
+  - [Latest release (0.5.0)](Release-Notes:-0.5.0)
+  - Older releases: [0.4.0](Release-Notes:-0.4.0), [0.3.2](Release-Notes:-0.3.2), [0.3.1](Release-Notes:-0.3.1), [0.3.0](Release-Notes:-0.3.0), [0.2.2](Release-Notes:-0.2.2), [0.2.1](Release-Notes:-0.2.1), [0.2.0](Release-Notes:-0.2.0), [0.1.1](Release-Notes:-0.1.1), [0.1.0](Release-Notes:-0.1.0)
+
+## For Mozilla developers
+
+  - [A git workflow for Gecko development](Mozilla:-A-git-workflow-for-Gecko-development)
+  - [Using a git clone of gecko-dev to push to mercurial](Mozilla:-Using-a-git-clone-of-gecko%E2%80%90dev-to-push-to-mercurial)
