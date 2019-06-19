@@ -21,7 +21,7 @@ $ git -c cinnabar.clone=https://index.taskcluster.net/v1/task/github.glandium.gi
 ```
 $ git config fetch.prune true
 ```
-- Assuming you have `watchman` installed, as well as git >= 2.16, set up your local git hook to make `git status` and friends faster:
+- Assuming you have `watchman` installed (eg via `brew install watchman` on Mac), as well as git >= 2.16, set up your local git hook to make `git status` and friends faster:
 ```
 $ mv .git/hooks/fsmonitor-watchman.sample .git/hooks/query-watchman
 $ git config core.fsmonitor .git/hooks/query-watchman
