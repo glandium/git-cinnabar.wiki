@@ -15,7 +15,7 @@ $ git clone hg::https://hg.mozilla.org/mozilla-unified gecko && cd gecko
 ```
 If you are using git-cinnabar version 0.5.1 or newer, you can try the following for a faster clone:
 ```
-$ git -c cinnabar.clone=https://index.taskcluster.net/v1/task/github.glandium.git-cinnabar.bundle.mozilla-unified/artifacts/public/bundle.git clone hg::https://hg.mozilla.org/mozilla-unified gecko && cd gecko
+$ git -c cinnabar.experiments=git-clone clone hg::https://hg.mozilla.org/mozilla-unified gecko && cd gecko
 ```
 - Set `fetch.prune` for git-cinnabar to be happier:
 ```
