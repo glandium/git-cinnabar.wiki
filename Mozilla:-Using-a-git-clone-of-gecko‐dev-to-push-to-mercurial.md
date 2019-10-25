@@ -85,7 +85,7 @@ $ git remote add aurora hg::https://hg.mozilla.org/releases/mozilla-aurora
 
 - For each of those remotes, set a push url:
 ```
-$ git remote set-url --push origin hg::ssh://hg.mozilla.org/mozilla-central
+$ git remote set-url --push central hg::ssh://hg.mozilla.org/mozilla-central
 $ git remote set-url --push inbound hg::ssh://hg.mozilla.org/integration/mozilla-inbound
 $ git remote set-url --push aurora hg::ssh://hg.mozilla.org/releases/mozilla-aurora
 (...)
