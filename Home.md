@@ -12,6 +12,7 @@ Table of Contents
 
 + [Release notes](#release-notes)
 + [For Mozilla developers](#for-mozilla-developers)
++ [Miscellaneous](#miscellaneous)
 
 
 ## Release notes
@@ -23,3 +24,7 @@ Table of Contents
 
   - [A git workflow for Gecko development](./Mozilla:-A-git-workflow-for-Gecko-development)
   - [Using a git clone of gecko-dev to push to mercurial](./Mozilla:-Using-a-git-clone-of-gecko%E2%80%90dev-to-push-to-mercurial)
+
+## Miscellaneous
+
+  - [Windows Support](./Windows-Support)
