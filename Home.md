@@ -1,6 +1,6 @@
 Welcome to the git-cinnabar wiki.
 
-Please take part of the [git-cinnabar survey](https://forms.gle/dpQZxYLKx2FZe9TVA)!
+Please take part in the [git-cinnabar survey](https://forms.gle/dpQZxYLKx2FZe9TVA)!
 
 ## Contributing ##
 
