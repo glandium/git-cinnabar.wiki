@@ -3,7 +3,7 @@ Welcome to the git-cinnabar wiki.
 ## Contributing ##
 
 * This wiki is open to editing by anyone with a GitHub account.
-* Please be considerate of external links if you're going to rename or removing a wiki page.
+* Please be considerate of external links if you're going to rename or remove a wiki page.
 
 
 Table of Contents
