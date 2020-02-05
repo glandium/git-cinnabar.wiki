@@ -1,5 +1,7 @@
 Welcome to the git-cinnabar wiki.
 
+Please take part of the [git-cinnabar survey](https://forms.gle/dpQZxYLKx2FZe9TVA)!
+
 ## Contributing ##
 
 * This wiki is open to editing by anyone with a GitHub account.
