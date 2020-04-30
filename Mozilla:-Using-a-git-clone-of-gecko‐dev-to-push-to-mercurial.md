@@ -3,6 +3,7 @@ The following setup requires version 0.5.5 or higher of git-cinnabar.
 - Clone gecko-dev
 ```
 $ git clone https://github.com/mozilla/gecko-dev
+$ cd gecko-dev
 ```
 
 - Change the remote to the mozilla-unified repository
