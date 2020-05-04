@@ -28,6 +28,15 @@ With this setup, you can e.g. create new topic branches based on the remote bran
 $ git checkout -b bugxxxxxxx origin/bookmarks/central
 ```
 
+To make the setup more idiomatic of git repos, you can create a symbolic ref:
+```
+$ git symbolic-ref refs/remotes/origin/master refs/remotes/origin/bookmarks/central
+```
+which allows you to do this:
+```
+$ git checkout -b bugxxxxxxx origin/master
+```
+
 When you're ready to test your code on try, you can use the `mach try` command,
 or, if you want to do things manually, setup a remote for the try server:
 ```
