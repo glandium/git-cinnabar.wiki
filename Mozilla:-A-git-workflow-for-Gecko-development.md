@@ -54,38 +54,6 @@ $ git push try
 This will push whatever your checked-out branch is, to the try server (thanks
 to the refspec in `remote.try.push`).
 
-When you're ready to push to an integration branch, remove any try commit.
-Add a remote for the integration branch. Example for mozilla-inbound:
-```
-$ git remote add inbound hg::ssh://hg.mozilla.org/integration/mozilla-inbound
-$ git config remote.inbound.skipDefaultUpdate true
-$ git config remote.inbound.push +HEAD:refs/heads/branches/default/tip
-```
-Rebase your changes on top of inbound:
-```
-git rebase --onto origin/bookmarks/inbound @{upstream}
-```
-Then push to the integration branch. Assuming the _inbound_ setup from above:
-```
-$ git push inbound
-```
-If you need to rebase again because someone else won the push race, use:
-```
-$ git fetch
-$ git rebase origin/bookmarks/inbound
-```
-
-But, this is only one possibility. You're essentially free to pick your own 
-preferred workflow. Just keep in mind that we generally prefer linear history
-on integration branches, so prefer rebase to merge (and, git-cinnabar doesn't
-support pushing merges yet). I'd recommend setting the `pull.ff` configuration
-to "only", by the way.
-
-Please note that rebasing something you pushed to e.g. try may leave dangling
-mercurial metadata in your git clone. `git cinnabar fsck` will tell you about
-them, but won't do anything about them, at least currently. Eventually, there
-will be a `git-gc`-like command.
-
 Please report any issue you encounter in the comments, or, if they are 
 git-cinnabar related, [on 
 github](https://github.com/glandium/git-cinnabar/issues/new).
