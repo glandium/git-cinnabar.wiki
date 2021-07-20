@@ -30,11 +30,11 @@ $ git checkout -b bugxxxxxxx origin/bookmarks/central
 
 To make the setup more idiomatic of git repos, you can create a symbolic ref:
 ```
-$ git symbolic-ref refs/remotes/origin/master refs/remotes/origin/bookmarks/central
+$ git symbolic-ref refs/remotes/origin/main refs/remotes/origin/bookmarks/central
 ```
 which allows you to do this:
 ```
-$ git checkout -b bugxxxxxxx origin/master
+$ git checkout -b bugxxxxxxx origin/main
 ```
 
 When you're ready to test your code on try, you can use the `mach try` command,
