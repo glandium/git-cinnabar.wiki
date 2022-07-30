@@ -19,8 +19,8 @@ Table of Contents
 
 ## Release notes
 
-  - [Latest release (0.5.9)](./Release-Notes:-0.5.9)
-  - Older releases: [0.5.8](./Release-Notes:-0.5.8), [0.5.7](./Release-Notes:-0.5.7), [0.5.6](./Release-Notes:-0.5.6), [0.5.5](./Release-Notes:-0.5.5), [0.5.4](./Release-Notes:-0.5.4), [0.5.3](./Release-Notes:-0.5.3), [0.5.2](./Release-Notes:-0.5.2), [0.5.1](./Release-Notes:-0.5.1), [0.5.0](./Release-Notes:-0.5.0), [0.4.0](./Release-Notes:-0.4.0), [0.3.2](./Release-Notes:-0.3.2), [0.3.1](./Release-Notes:-0.3.1), [0.3.0](./Release-Notes:-0.3.0), [0.2.2](./Release-Notes:-0.2.2), [0.2.1](./Release-Notes:-0.2.1), [0.2.0](./Release-Notes:-0.2.0), [0.1.1](./Release-Notes:-0.1.1), [0.1.0](./Release-Notes:-0.1.0)
+  - [Latest release (0.5.10)](./Release-Notes:-0.5.10)
+  - Older releases: [0.5.9](./Release-Notes:-0.5.9), [0.5.8](./Release-Notes:-0.5.8), [0.5.7](./Release-Notes:-0.5.7), [0.5.6](./Release-Notes:-0.5.6), [0.5.5](./Release-Notes:-0.5.5), [0.5.4](./Release-Notes:-0.5.4), [0.5.3](./Release-Notes:-0.5.3), [0.5.2](./Release-Notes:-0.5.2), [0.5.1](./Release-Notes:-0.5.1), [0.5.0](./Release-Notes:-0.5.0), [0.4.0](./Release-Notes:-0.4.0), [0.3.2](./Release-Notes:-0.3.2), [0.3.1](./Release-Notes:-0.3.1), [0.3.0](./Release-Notes:-0.3.0), [0.2.2](./Release-Notes:-0.2.2), [0.2.1](./Release-Notes:-0.2.1), [0.2.0](./Release-Notes:-0.2.0), [0.1.1](./Release-Notes:-0.1.1), [0.1.0](./Release-Notes:-0.1.0)
 
 ## For Mozilla developers
 
