@@ -28,9 +28,9 @@ With this setup, you can e.g. create new topic branches based on the remote bran
 $ git checkout -b bugxxxxxxx origin/bookmarks/central
 ```
 
-To make the setup more idiomatic of git repos, you can create a symbolic ref:
+To make the setup more idiomatic of git repos, you can add another fetch refspec:
 ```
-$ git symbolic-ref refs/remotes/origin/main refs/remotes/origin/bookmarks/central
+$ git config --add remote.origin.fetch refs/heads/bookmarks/central:refs/remotes/origin/main
 ```
 which allows you to do this:
 ```
