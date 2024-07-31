@@ -1,7 +1,6 @@
-# What's new since 0.6.2?
+# What's new since 0.6.3?
 
 - Based on git 2.46.0.
-- Support passing arguments to Mercurial commands via HTTP POST (httppostargs).
 - Fixed `git cinnabar fsck` to avoid misreporting weird old Mercurial file history as metadata corruption.
 - Fixed the creation of empty trees for manifests.
 - Fixed access to ssh remotes with absolute paths.
