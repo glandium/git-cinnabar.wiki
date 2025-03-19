@@ -1,18 +1,8 @@
-The following setup requires version 0.5.5 or higher of git-cinnabar.
+The following setup requires version 0.7.0 or higher of git-cinnabar.
 
-- Clone gecko-dev
+- Clone mozilla-unified
 ```
-$ git clone https://github.com/mozilla/gecko-dev && cd gecko-dev
-```
-
-- Change the remote to the mozilla-unified repository
-```
-$ git remote set-url origin hg::https://hg.mozilla.org/mozilla-unified
-```
-
-- Then update:
-```
-$ git remote update
+$ git -c cinnabar.graft=https://github.com/mozilla/gecko-dev clone hg::https://hg.mozilla.org/mozilla-unified && cd mozilla-unified
 ```
 
 Now, you're mostly done setting things up. Check out the [git workflow for
